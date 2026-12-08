@@ -1,0 +1,119 @@
+/* Load after style.css. */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.theme-toggle {
+    display: inline-grid;
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+    place-items: center;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--white);
+    color: var(--text);
+    font: inherit;
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.theme-toggle:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.theme-toggle:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+}
+
+@media (min-width: 769px) and (max-width: 1000px) {
+    .navbar {
+        gap: 14px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #0d111a;
+    --checker: #151c29;
+    --white: #171f2c;
+    --text: #f3f6fb;
+    --text-light: #b8c2d2;
+    --border: #354257;
+    --primary: #9dbfff;
+    --primary-dark: #7eabff;
+    --shadow: 0 15px 40px rgb(0 0 0 / 30%);
+}
+
+:root[data-theme="dark"] body {
+    background: repeating-conic-gradient(
+        var(--checker) 0% 25%,
+        var(--bg) 0% 50%
+    ) 0 0 / 48px 48px var(--bg);
+}
+
+:root[data-theme="dark"] .header {
+    background: rgb(13 17 26 / 92%);
+}
+
+:root[data-theme="dark"] :is(
+    .card,
+    .about-card,
+    .timeline-content,
+    .education-card,
+    .skill-box,
+    .resume-card,
+    .contact-card
+) {
+    background: var(--white);
+}
+
+:root[data-theme="dark"] :is(.hero-left img, .timeline-dot) {
+    border-color: var(--white);
+}
+
+:root[data-theme="dark"] .btn,
+:root[data-theme="dark"] .skill-tags span:hover {
+    color: var(--bg);
+}
+
+:root[data-theme="dark"] .btn.secondary {
+    background: var(--white);
+    color: var(--primary);
+}
+
+:root[data-theme="dark"] .btn.secondary:hover {
+    background: var(--primary);
+    color: var(--bg);
+}
+
+:root[data-theme="dark"] .skill-tags span {
+    background: #24334a;
+}
+
+:root[data-theme="dark"] .skill-tags span:hover {
+    background: var(--primary);
+}
+
+:root[data-theme="dark"] ::selection {
+    color: var(--bg);
+}
+
+:root[data-theme="dark"] ::-webkit-scrollbar-track {
+    background: var(--bg);
+}
+
+@media (max-width: 768px) {
+    :root[data-theme="dark"] .navbar.show {
+        background: var(--white);
+    }
+}
