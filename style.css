@@ -826,6 +826,7 @@ CONTACT
 .contact-card a{
 
     color:var(--text-light);
+    overflow-wrap: anywhere;
 
 }
 
@@ -834,13 +835,6 @@ CONTACT
     color:var(--primary);
 
 }
-
-a{
-
-    overflow-wrap: anywhere;
-
-}
-
 
 /* ==========================================
 FOOTER
